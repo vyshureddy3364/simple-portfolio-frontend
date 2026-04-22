@@ -1,0 +1,6 @@
+The things used in this project . 
+html {
+  scroll-behavior: smooth;
+} ->makes the page scroll smoothly (instead of instantly jumping) when navigating or clicking links within the page.
+
+object-fit: contain; /*“Fit inside the given box without stretching”*/

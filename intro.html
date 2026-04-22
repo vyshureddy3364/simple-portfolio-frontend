@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portifolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+     <nav id = "navbar">
+        <ul id ="nav-items">
+            <ul id="nav-items">
+            <li><a href="#about-info">About Me</a></li>
+             <li><a href="#skills-info">Skills</a></li>
+            <li><a href="#projects-info">Projects</a></li>
+            <li><a href="#contact-info">Contact</a></li>
+</ul>
+            
+        </ul>
+    </nav>
+
+    <!-- myself section -->
+     <section id="about-info">
+        <div id="mydiv">
+        <h1>I,M VYSHNAVI MALLAMPATI</h1>
+        <h1>Web Developer</h1>
+        <!-- <img class = "hero-img" src="css.png"  class="hero-img"> -->
+    </div>
+        <h1>WHO AM I </h1>
+        <p>I enjoy building smart and efficient web applications. 
+            I work with both frontend and backend technologies to create responsive and user-friendly websites.</p>
+     </section>
+     <!-- skills section -->
+
+     <section id="skills-info">
+        <h1>MY SKILLS</h1>
+        
+            <ul class="skills-grid">
+  <li class="skill">
+    <img src="images/icons8-html-48.png">
+    <p>HTML</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-css-48.png">
+    <p>CSS</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-javascript-48.png">
+    <p>JavaScript</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-python-48.png">
+    <p>Python</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-mysql-48.png">
+    <p>MySQL</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-django-36.png">
+    <p>Django</p>
+  </li>
+
+  <li class="skill">
+    <img src="images/icons8-react-24.png">
+    <p>React</p>
+  </li>
+</ul>
+        
+
+        <div class = "skills-grid2">
+            <h2>4</h2>
+            <h4>Years Working Experience </h4>
+            <a href="files/cv.pdf" download id="download-btn">Download My CV</a>
+        </div>
+     </section>
+     <!-- projects section -->
+      <section id = "projects-info">
+        <h1>MY PROJECTS</h1>
+        <div class="project-container">
+        <div class="project-card">
+            <h3> Event Management System</h3>
+            <p>A web application built using frontend technologies and Django to manage events, registrations, and user interactions efficiently.</p>
+            </div>
+            <div class="project-card">
+            <h3> Expense Tracker</h3>
+            <p>A simple expense tracking application developed using frontend, Python, and MySQL to record and manage daily expenses.</p>
+            </div>
+            <div class="project-card">
+            <h3>Personal Website</h3>
+            <p>A simple personal website using frontend to Showcase my skills like a portfolio.</p>
+            </div>
+        
+        </div>
+      </section>
+
+     <!-- contact section -->
+
+     <section id = "contact-info">
+    <h2>Contact Me</h2>
+  <p>Email: vyshureddy6433@gmail.com</p>
+  <p>LinkedIn: https://www.linkedin.com/in/mallampati-vyshnavi</p>
+  <p>GitHub: https://github.com/vyshureddy3364</p>
+
+     </section>
+     <div id="custom-alert">
+      Thanks For Downloading My Cv!
+     </div>
+
+
+
+
+     <script>
+      const btn = document.getElementById("download-btn");
+const popup = document.getElementById("custom-alert");
+
+btn.addEventListener("click", () => {
+  popup.style.display = "block";
+
+  setTimeout(() => {
+    popup.style.display = "none";
+  }, 2000); // 2 seconds
+});
+
+     </script>
+</body>
+</html>
